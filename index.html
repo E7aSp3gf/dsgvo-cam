@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutzhinweise zur Videoüberwachung - DSGVO Konform</title>
+    <meta name="description" content="DSGVO-konforme Datenschutzhinweise zur Videoüberwachung mit notwendigen gesetzlichen Anforderungen">
+    
+    <style>
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #3b82f6;
+            --accent-color: #06b6d4;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --error-color: #ef4444;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+            --text-light: #9ca3af;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f9fafb;
+            --bg-tertiary: #f3f4f6;
+            --border-color: #e5e7eb;
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+            --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.15);
+            --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            color: var(--text-primary);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--bg-primary);
+            border-radius: 12px;
+            box-shadow: var(--shadow-xl);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .header {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 40px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%236b46a5' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v-2h2v-2h2v-2h-2v-2h-2v6h4zm0-10v-4h-2v4h-4v-2h2v-2h2v-2h-2v-2h-2v6h4zM6 34v-4H4v4H2v-2h2V28h2v6H6zm0-10v-4H4v4H2v-2h2V28h2v6H6zm36-30v4h-2V4h-4v2h2v2H34v-2H32v6h4V8h2V4h4v2h2zm0 10v4h-2v4h-4v-2h2v-2h2v-2h-2v-2h-2v6h4zm0 20v4h-2v4h-4v-2h2v-2h2v-2h-2v-2h-2v6h4zm-36-30v4H4v4H2v-2h2V28h2v6H4v4h4v-2H4v-2h2v-2h2v-2H4v-2H2v6h4v-4H4V4h2V2h4v2h2V2h4v2h2V2h4v2h2V2h4v2h2zm-2 40v-4h-2v4h-4v-2h2v-2h2v-2h-2v-2h-2v6h4zm0-10v-4h-2v4h-4v-2h2v-2h2v-2h-2v-2h-2v6h4z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.3;
+            animation: move 10s linear infinite;
+        }
+
+        @keyframes move {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(60px, 60px); }
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .header .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-weight: 400;
+            margin-bottom: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .toc {
+            background: var(--bg-tertiary);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid var(--secondary-color);
+        }
+
+        .toc h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .toc-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .toc-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            padding: 5px 10px;
+            background: var(--bg-primary);
+            border-radius: 4px;
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .toc-links a:hover {
+            background: var(--secondary-color);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border-color);
+            position: relative;
+        }
+
+        h2::before {
+            content: '📋';
+            margin-right: 10px;
+            opacity: 0.7;
+        }
+
+        h3 {
+            color: var(--text-primary);
+            font-size: 1.3rem;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        ul, ol {
+            margin-bottom: 20px;
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid var(--accent-color);
+            margin: 25px 0;
+            transition: var(--transition);
+        }
+
+        .contact-info:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-info h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .contact-info p {
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .contact-info a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            transition: var(--transition);
+        }
+
+        .contact-info a:hover {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        .alert {
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid;
+            position: relative;
+        }
+
+        .alert-info {
+            background: var(--bg-secondary);
+            border-color: var(--secondary-color);
+            color: var(--text-secondary);
+        }
+
+        .alert-success {
+            background: #f0fdf4;
+            border-color: var(--success-color);
+            color: #065f46;
+        }
+
+        .alert-warning {
+            background: #fffbeb;
+            border-color: var(--warning-color);
+            color: #92400e;
+        }
+
+        .alert-error {
+            background: #fef2f2;
+            border-color: var(--error-color);
+            color: #991b1b;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: var(--secondary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-secondary {
+            background: var(--text-light);
+        }
+
+        .btn-secondary:hover {
+            background: var(--text-secondary);
+        }
+
+        .footer {
+            background: var(--bg-tertiary);
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid var(--border-color);
+            margin-top: 30px;
+        }
+
+        .footer p {
+            margin: 0;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--secondary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            
+            .container {
+                box-shadow: none;
+                border: 1px solid #ccc;
+            }
+            
+            .header {
+                background: white !important;
+                color: black !important;
+            }
+            
+            .back-to-top {
+                display: none;
+            }
+            
+            .toc {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                border-radius: 8px;
+            }
+            
+            .header {
+                padding: 25px 20px;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .content {
+                padding: 25px 20px;
+            }
+            
+            .toc-links {
+                flex-direction: column;
+            }
+            
+            h2::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="back-to-top" id="backToTop">↑</div>
+        
+        <div class="header">
+            <h1>📹 Datenschutzhinweise zur Videoüberwachung</h1>
+            <p class="subtitle">Wir setzen auf dem von uns genutzten Grundstück eine Videoüberwachung ein.</p>
+        </div>
+
+        <div class="content">
+            <div class="toc">
+                <h3>📋 Inhaltsverzeichnis</h3>
+                <div class="toc-links">
+                    <a href="#zweck">Zweck der Videoüberwachung</a>
+                    <a href="#rechtsgrundlage">Rechtsgrundlage</a>
+                    <a href="#datenempfaenger">Datenempfänger</a>
+                    <a href="#eu">Datenverarbeitung außerhalb EU</a>
+                    <a href="#datenschutzbeauftragter">Datenschutzbeauftragter</a>
+                    <a href="#rechte">Ihre Rechte</a>
+                    <a href="#loeschung">Löschung der Daten</a>
+                    <a href="#beschwerde">Beschwerderecht</a>
+                </div>
+            </div>
+
+            <hr>
+
+            <h2 id="zweck">Zweck der Videoüberwachung</h2>
+            <p>Die Videoüberwachung erfolgt zur Wahrnehmung des <strong>Hausrechts</strong>. Die Videoüberwachung erfolgt auch zur <strong>Verhinderung von Straftaten</strong> sowie zur <strong>Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.</strong></p>
+
+            <h2 id="rechtsgrundlage">Rechtsgrundlage der Videoüberwachung und verfolgte Interessen</h2>
+            <p>Rechtsgrundlage der Videoüberwachung ist Art. 6 Abs. 1 lit. f) DSGVO.</p>
+            <p>Soweit besondere Kategorien personenbezogener Daten verarbeitet werden, erfolgt dies auf Grundlage von Art. 9 Abs. 2 lit. f) DSGVO.</p>
+            <p>Die von uns mit der Videoüberwachung verfolgten <strong>Interessen</strong> sind:</p>
+            <ul>
+                <li>Wahrnehmung des Hausrechts</li>
+                <li>Verhinderung von Straftaten und</li>
+                <li>Unterstützung bei der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen</li>
+            </ul>
+
+            <h2 id="datenempfaenger">Empfänger / Weitergabe von Daten</h2>
+            <p>Eine Weitergabe der Daten erfolgt grundsätzlich erst mal nicht. Optional an von uns beauftragte Dienstleister, die Überwachungsaufgaben für uns wahrnehmen.</p>
+            <p>Im Falle des Verdachts von strafbaren Handlungen geben wir die Daten zudem ggf. an Rechtsanwältinnen, Rechtsanwälte, Versicherungsunternehmen und Strafverfolgungsbehörden weiter.</p>
+            <p>Ansonsten werden die Daten nur weitergegeben, wenn es eine Rechtsgrundlage für die Weitergabe gibt. Dies kann insbesondere der Fall sein, wenn die Polizei oder sonstige Sicherheitsbehörden im Rahmen der sog. Gefahrenabwehr tätig werden und einen Zugriff auf die Daten der Videoüberwachung verlangen.</p>
+
+            <h2 id="eu">Datenverarbeitung außerhalb der Europäischen Union</h2>
+            <p>Eine Verarbeitung von personenbezogenen Daten außerhalb der Europäischen Union findet im Rahmen der Videoüberwachung nicht statt.</p>
+
+            <h2 id="datenschutzbeauftragter">Datenschutzbeauftragter</h2>
+            <p>Wir haben einen Datenschutzbeauftragten benannt.</p>
+            <p>Sie erreichen diesen wie folgt:</p>
+            
+            <div class="contact-info">
+                <h3>👤 Datenschutzbeauftragter</h3>
+                <p><strong>Mustermensch GmbH</strong></p>
+                <p>– Datenschutzbeauftragte/r –</p>
+                <p>Musterstr. 123</p>
+                <p>12345 Musterstadt</p>
+                <p><strong>E-Mail:</strong> <a href="mailto:datenschutz@mustermensch.de">datenschutz@mustermensch.de</a></p>
+            </div>
+
+            <h2 id="rechte">Ihre Rechte als Betroffene/r</h2>
+            <p>Sie haben das Recht auf <strong> Auskunft </strong> über die Sie betreffenden personenbezogenen Daten. Sie können sich für eine Auskunft jederzeit an uns wenden.</p>
+            
+            <div class="alert alert-info">
+                <strong>Hinweis:</strong> Bei einer Auskunftsanfrage, die nicht schriftlich erfolgt, bitten wir um Verständnis dafür, dass wir ggf. Nachweise von Ihnen verlangen, die belegen, dass Sie die Person sind, für die Sie sich ausgeben.
+            </div>
+
+            <p>Ferner haben Sie ein Recht auf <strong> Berichtigung </strong> oder <strong> Löschung </strong> oder auf <strong> Einschränkung </strong> der Verarbeitung, soweit Ihnen dies gesetzlich zusteht.</p>
+            <p>Schließlich haben Sie ein <strong> Widerspruchsrecht </strong> gegen die Verarbeitung im Rahmen der gesetzlichen Vorgaben.</p>
+            <p>Ein Recht auf <strong> Datenübertragbarkeit </strong> besteht ebenfalls im Rahmen der datenschutzrechtlichen Vorgaben.</p>
+
+            <h2 id="loeschung">Löschung von Daten</h2>
+            <p>Daten aus der Videoüberwachung werden grundsätzlich nach Ablauf von 72 Stunden gelöscht.</p>
+            
+            <div class="alert alert-warning">
+                <strong>Wichtig:</strong> Eine längere Speicherung kann anlassbezogen erfolgen, wenn Tatsachen die Annahme rechtfertigen, dass auf Aufnahmen aus einem eingegrenzten Zeitraum, Handlungen zu sehen sind, die als Straftat verfolgt oder zur Geltendmachung von zivilrechtlichen Ansprüchen genutzt werden sollen.
+            </div>
+
+            <h2 id="beschwerde">Beschwerderecht bei einer Aufsichtsbehörde</h2>
+            <p>Sie haben das Recht, sich über die Verarbeitung personenbezogener Daten durch uns bei einer <strong> Aufsichtsbehörde </strong> für den Datenschutz zu beschweren.</p>
+            <hr>
+            <div class="alert alert-success">
+                <strong>Stand Text: 09.09.2025 / Online set: 09.09.2025</strong>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Fam. Kössler - Alle Rechte vorbehalten | <a href="#" onclick="window.print(); return false;">Drucken</a> | <a href="#" onclick="window.location.reload(); return false;">Aktualisieren</a></p>
+        </div>
+    </div>
+
+    <script>
+        // Back to top button functionality
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scroll for table of contents links
+        document.querySelectorAll('.toc-links a').forEach(anchor => {
+            anchor.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(anchor.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Print functionality
+        function printPage() {
+            window.print();
+        }
+
+        // Add print button to footer for mobile devices
+        if (window.innerWidth <= 768) {
+            const footer = document.querySelector('.footer p');
+            footer.innerHTML += ' | <a href="#" onclick="printPage()">Drucken</a>';
+        }
+
+        // Accessibility: Add keyboard navigation support
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                // Close any open modals or dropdowns
+                console.log('Escape key pressed');
+            }
+        });
+
+        // Add loading animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            setTimeout(() => {
+                document.body.style.transition = 'opacity 0.5s ease-in';
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
